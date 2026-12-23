@@ -29,7 +29,8 @@ Run the program:
 java Main
 
 ## Screenshots
-Program output is available in docs/screenshots/.
+
+![Program output](docs/screenshots/output.png)
 
 ## Reflection
 Inheritance helped simplify the design because
