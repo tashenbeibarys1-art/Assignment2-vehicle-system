@@ -1,0 +1,41 @@
+# Vehicle Management System
+
+## Project Overview
+This project is a Vehicle Management System written in Java.
+It demonstrates inheritance, abstraction, composition,
+aggregation and method overriding.
+
+## Class Hierarchy
+- Vehicle: Abstract parent class.
+- Car: Represents a car.
+- Motorcycle: Represents a motorcycle.
+- Truck: Represents a truck.
+- Driver: Stores driver information.
+- Main: Runs the program.
+
+## Method Overriding
+Each vehicle subclass implements startEngine()
+and stopEngine() differently.
+
+## Access Modifiers
+Private fields protect object data.
+Protected fields allow access from subclasses.
+
+## How to Run
+Compile the program:
+javac *.java
+
+Run the program:
+java Main
+
+## Screenshots
+Program output is available in docs/screenshots/.
+
+## Reflection
+Inheritance helped simplify the design because
+all vehicles share common fields and methods.
+Method overriding allowed each vehicle to have
+its own engine behavior.
+
+Protected and default access modifiers helped
+me understand how access to class members works.
